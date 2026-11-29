@@ -1,0 +1,6 @@
+﻿flask
+pymongo
+python-dotenv
+bcrypt
+dnspython
+gunicorn
